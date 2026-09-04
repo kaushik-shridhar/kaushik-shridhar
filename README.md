@@ -21,6 +21,6 @@
 ---
 
 ## 📫 Connect With Me  
-📧 **shridharkaushik1@gmail.com**  
+📧 **kaushik.shridhar.work@gmail.com**  
 🔗 [LinkedIn](https://linkedin.com/in/kaushik-shridhar)<br>
 🌐 [GitHub](https://github.com/kaushik-shridhar)  
